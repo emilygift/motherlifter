@@ -1,0 +1,8 @@
+# Not part of the hosted app
+server.js
+package.json
+package-lock.json
+README.txt
+node_modules/
+data/
+.DS_Store
